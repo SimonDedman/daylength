@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "daylength: calculate day length from date, latitude, and longitude"
+abstract: >-
+  R code to calculate day length from date, latitude, and longitude, giving a biologically
+  meaningful environmental covariate in place of human-construct encodings such as day of
+  year.
+authors:
+  - family-names: Dedman
+    given-names: Simon
+    orcid: "https://orcid.org/0000-0002-9108-972X"
+    affiliation: "Florida International University"
+  - family-names: Froeschke
+    given-names: John
+    affiliation: "Gulf of Mexico Fishery Management Council"
+repository-code: "https://github.com/SimonDedman/daylength"
+license: MIT
+keywords:
+  - day length
+  - photoperiod
+  - environmental covariates
+  - R
