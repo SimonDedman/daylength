@@ -1,4 +1,6 @@
 # daylength
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24731724.svg)](https://doi.org/10.5281/zenodo.24731724)
 Calculate day length from date, lat &amp; lon values.
 
 Author: Simon Dedman
